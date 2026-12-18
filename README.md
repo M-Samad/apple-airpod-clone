@@ -1,3 +1,13 @@
+# Apple AirPods clone
+
+One of my early learning projects (Dec 2022), from before my first job. Archived here from my LinkedIn profile.
+
+Tech stack: React.js, JavaScript, HTML, CSS
+
+Apple AirPods website clone using React.js, with several scroll-based animations and effects.
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
