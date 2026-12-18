@@ -1,5 +1,7 @@
 # Apple AirPods clone
 
+Live demo: https://apple-airpod-clone.netlify.app/
+
 One of my early learning projects (Dec 2022), from before my first job. Archived here from my LinkedIn profile.
 
 Tech stack: React.js, JavaScript, HTML, CSS
